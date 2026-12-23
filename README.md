@@ -35,7 +35,7 @@
 
 ### 🧠 About Me
 
-I’m a **System Analyst, AI Automation Engineer with a Data Engineering knowledge**.  
+I’m a **System Analyst, AI Automation enthusiast with a inter data engineering knowledge**.  
 I design systems, automate workflows, and turn chaotic data into structured, scalable solutions.
 
 What I focus on:
